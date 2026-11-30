@@ -1,0 +1,11 @@
+{
+  "name": "omnipos-goc-nho",
+  "version": "4.0.0",
+  "private": true,
+  "description": "OmniPOS - Góc Nhỏ (web tĩnh + server.js, deploy Vercel)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
