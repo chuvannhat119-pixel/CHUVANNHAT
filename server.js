@@ -20,7 +20,7 @@ const TYPES = {
 
 function handler(req, res) {
   let urlPath = decodeURIComponent((req.url || '/').split('?')[0]);
-  if (urlPath === '/' || urlPath === '') urlPath = '/index.html';
+  if (urlPath === '/' || urlPath === '') urlPath = 'index.html';
   const file = path.normalize(path.join(PUBLIC_DIR, urlPath));
   // chặn truy cập ra ngoài thư mục public
   const target = file.startsWith(PUBLIC_DIR) && fs.existsSync(file) && fs.statSync(file).isFile()
